@@ -5,7 +5,7 @@
 ## 数据规模总览
 
 <!-- STATS:START -->
-共收录 **50 大品牌（国产 27 + 合资/外资 13） / 231 款在售主力车型 / 865 个 SKU**（数据更新日期：**2026-11-27**），在线预览见 **[GitHub Pages 车型配置展厅](https://jihuayu.github.io/cars/)**，全量索引见 [`index.json`](./index.json)，数据结构定义见 [`schema.json`](./schema.json)。
+共收录 **50 大品牌（国产 27 + 合资/外资 13） / 231 款在售主力车型 / 865 个 SKU**（数据更新日期：**2026-11-30**），在线预览见 **[GitHub Pages 车型配置展厅](https://jihuayu.github.io/cars/)**，全量索引见 [`index.json`](./index.json)，数据结构定义见 [`schema.json`](./schema.json)。
 
 | 厂商目录 | 品牌 | 产地类型 | 车型数 | SKU 数 | 品牌索引 |
 | :--- | :--- | :--- | ---: | ---: | :--- |
