@@ -1,13 +1,13 @@
 {
-  "synced_at": "2026-11-27T14:46:15+08:00",
-  "data_as_of": "2026-11-27",
+  "synced_at": "2026-12-01T11:08:55+08:00",
+  "data_as_of": "2026-12-01",
   "source_url": "https://www.miit-eidc.org.cn/col/col1691/index.html",
   "limit": 6,
   "total_batches": 6,
   "index_error": null,
   "yhgscx_probe": {
     "portal_url": "https://yhgscx.miit.gov.cn/",
-    "probed_at": "2026-11-27T14:46:12+08:00",
+    "probed_at": "2026-12-01T11:08:52+08:00",
     "portal_reachable": true,
     "api_available": false,
     "api_endpoint": null,
