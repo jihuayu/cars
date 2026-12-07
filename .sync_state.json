@@ -1,0 +1,952 @@
+{
+  "https://aito.auto/model/m6/configuration/": {
+    "hash": "8803f93a7edc1dfd",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://aito.auto/model/m8/configuration/": {
+    "hash": "86ca01e39f9ccb2b",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://aito.auto/model/m9/configuration/": {
+    "hash": "6b68150a85df58b3",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/2357.html": {
+    "hash": "abc39d7cff9cbdb9",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/2664.html": {
+    "hash": "b952d16764e4a2eb",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/4867.html": {
+    "hash": "bec66f6ec394191e",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/4942.html": {
+    "hash": "e79bd9c9cf88f0d4",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/5382.html": {
+    "hash": "45096ad6a6ff1e5a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6265.html": {
+    "hash": "5f9050513ce524e0",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6369.html": {
+    "hash": "f778906522c3e0bf",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6404.html": {
+    "hash": "01c9cf9bc9233a86",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6504.html": {
+    "hash": "4f3af3574e619b89",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6544.html": {
+    "hash": "60970c60594a5875",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6640.html": {
+    "hash": "e40ac93aee98d621",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6649.html": {
+    "hash": "922c1e28ef5b2996",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6654.html": {
+    "hash": "2b3d17d5eae51dbc",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6714.html": {
+    "hash": "a805ba71c654bfea",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6903.html": {
+    "hash": "b8fe72ce2e654e38",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6913.html": {
+    "hash": "8bb201b961566f7d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/6975.html": {
+    "hash": "7dc49f80f1833dd0",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7044.html": {
+    "hash": "fdec7b5561f5eae3",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7208.html": {
+    "hash": "065fb23c7ece89db",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7223.html": {
+    "hash": "be6f0777eefad12f",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7230.html": {
+    "hash": "aaba63375a8d2036",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7245.html": {
+    "hash": "7ca4f852bf52690b",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7275.html": {
+    "hash": "cf2f46e13104ed4e",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7344.html": {
+    "hash": "85e779f2108f9ce4",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7378.html": {
+    "hash": "6d7448755112d8fc",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7380.html": {
+    "hash": "a9afd52e30c6cbd2",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7413.html": {
+    "hash": "08bb38ec8c3a1f24",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7628.html": {
+    "hash": "4362ea16c47c09d4",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7630.html": {
+    "hash": "b32e88be0694f001",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7633.html": {
+    "hash": "ac216136f3d75f98",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7677.html": {
+    "hash": "dad85c09fb46bd41",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7692.html": {
+    "hash": "8c280a910edb09a9",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7704.html": {
+    "hash": "1d7ab7cc4106f411",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7712.html": {
+    "hash": "c0b2f15c6221d1ef",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7713.html": {
+    "hash": "925d7b040ee8c68d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7724.html": {
+    "hash": "81af691001b0dac3",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7728.html": {
+    "hash": "a86253318a65da00",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7730.html": {
+    "hash": "24a40a707f983855",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7826.html": {
+    "hash": "dd52173ac4d01633",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7925.html": {
+    "hash": "9b4f93cab7b5825b",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/7990.html": {
+    "hash": "7770c8b2787055d9",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/8084.html": {
+    "hash": "e7ef36d45e3de07a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/8105.html": {
+    "hash": "37a7b609e975b901",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/8205.html": {
+    "hash": "c66f02b90cb74761",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/8259.html": {
+    "hash": "17c7075bf279f548",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/series/8591.html": {
+    "hash": "089c0297297e5378",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/66122.html": {
+    "hash": "217dfad36a723004",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/67520.html": {
+    "hash": "d7f7e6f872736195",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/72252.html": {
+    "hash": "7653794b4e3ab4e5",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/73126.html": {
+    "hash": "98dd3a8649de1010",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/73654.html": {
+    "hash": "42a924b0b2c0a49c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/77362.html": {
+    "hash": "f3c6cc109c4f6b11",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/77874.html": {
+    "hash": "6ec75f11347ac2b8",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/78307.html": {
+    "hash": "6322a96d7e4f2d6f",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/config/spec/78924.html": {
+    "hash": "d9c672ce2b3ee93a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://car.autohome.com.cn/price/brand-448-632.html": {
+    "hash": "74d08832ed83a255",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://cn.leapmotor.com/parameter-pk-web.html?carTypeId=1&platform=web": {
+    "hash": "1e68d7345b686638",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://configuration.onvo.cn/index?model_code=L60&scene=office": {
+    "hash": "e3b0c44298fc1c14",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://deepal.com.cn/car/configuration?car=L07&source=1&sort=1": {
+    "hash": "6db0942763e2412f",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://detail.zol.com.cn/2127/2126069/param.shtml": {
+    "hash": "33d8bb3f94ca69fd",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://fulwin.chery.cn/vehicles/a9l/": {
+    "hash": "79da93e364177e52",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://fulwin.chery.cn/vehicles/t11/": {
+    "hash": "c588c934f0f53a65",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://fulwin.chery.cn/vehicles/t9longrange/": {
+    "hash": "a7319ac6ec3cc68c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://galaxy.geely.com/": {
+    "hash": "5fd971ae8b0c02b0",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://galaxy.geely.com/E8": {
+    "hash": "135ab5ddf3ecd510",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://galaxy.geely.com/xingyuan/": {
+    "hash": "613b151f4d86254a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/wenjie/m5-new/configuration/": {
+    "hash": "610edd3ae5c64dc1",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/wenjie/m7-new/configuration/": {
+    "hash": "d698d0884240b832",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/xiangjie/s9t/configuration/": {
+    "hash": "051808b83365f733",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/xiangjie/v8/": {
+    "hash": "58002125f867ded2",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/zhijie/rx/": {
+    "hash": "3494048bc1dfe312",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/zhijie/s7/configuration/": {
+    "hash": "08e3c7a25ad66b0e",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/zhijie/v9/configuration/": {
+    "hash": "a7882375a5629cbb",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://hima.auto/zunjie/s800/configuration/": {
+    "hash": "d253d9471ec042a6",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://leapmotor.cn/B10.html": {
+    "hash": "6b20d249a88c47b0",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://leapmotor.cn/C16.html": {
+    "hash": "e6538c9ae8e6956c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://leapmotor.cn/parameter-pk-web.html?platform=web&carTypeId=11": {
+    "hash": "b8231c513b0b875a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://m.svw-volkswagen.com/id4x": {
+    "hash": "db03218dde89bd1d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://m.zeekrlife.com/config": {
+    "hash": "6d090d2268d1f373",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://m.zeekrlife.com/zeekr001": {
+    "hash": "6d090d2268d1f373",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://m.zeekrlife.com/zeekr007": {
+    "hash": "6d090d2268d1f373",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://m.zeekrlife.com/zeekr009": {
+    "hash": "6d090d2268d1f373",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://m.zeekrlife.com/zeekr9x": {
+    "hash": "6d090d2268d1f373",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2026/april/0422-cadillac.html": {
+    "hash": "285dcd5c3f28a926",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.aion.com.cn/vehicle/config/table?cid=NjI%3D": {
+    "hash": "d8905ab50dd1a325",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.arcfox.com.cn/": {
+    "hash": "b2a1450b24d5d118",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.arcfox.com.cn/S6/index.html": {
+    "hash": "168a6e5a4707295a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.arcfox.com.cn/T5/index.html": {
+    "hash": "75e752c08f852816",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.avatr.com/configuration?car=06": {
+    "hash": "5cb7b8d375abe025",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.avatr.com/configuration?car=06T": {
+    "hash": "4d610c9ccfe371e9",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.avatr.com/configuration?car=07": {
+    "hash": "1df806710244fffd",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.avatr.com/configuration?car=07L": {
+    "hash": "e50cbb71828aad76",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.avatr.com/configuration?car=11": {
+    "hash": "2311a2a75ad0e96f",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.avatr.com/configuration?car=12": {
+    "hash": "5e109ef7ca9fcdcc",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.bitauto.my/zh/wiki/%E5%A4%A7%E4%BC%97ID.4%20CROZZ/": {
+    "hash": "e6124d837b4e6dc1",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.bmw.com.cn/zh/all-models/bmw-i/ix3/2026/specsheet.html": {
+    "hash": "f93ce457abd5bc80",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.buick.com.cn/electra_l7": {
+    "hash": "8ef500229def4fd3",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.byd.com/cn": {
+    "hash": "9e5d34664df09d53",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.byd.com/cn/dynasty-home/models/yuan/yuan-up": {
+    "hash": "2ed4f176c276de3d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.byd.com/cn/ocean-home/models/haibao/haibao-07-dm-i": {
+    "hash": "bb85b70b9592d972",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.bydauto.com.cn/pc/": {
+    "hash": "9e5d34664df09d53",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.changan-mazda.com.cn/headlines/detail/?id=789": {
+    "hash": "cd5ac2080ebcfdee",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.changan.com.cn/qiyuan/": {
+    "hash": "411c3fdf53fa4c11",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.deepal.com.cn/car/configuration?car=S05&sort=1&source=1": {
+    "hash": "670577fc28d38161",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.deepal.com.cn/car/parameter": {
+    "hash": "fc736c8a07158887",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.denza.com/cn2_0/brand.html": {
+    "hash": "0861418fae4b26e4",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.denza.com/cn2_0/care-compare?goodsId=31": {
+    "hash": "a96f207cb5538e9c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.dongfeng-honda.com/S7/configuration.html": {
+    "hash": "0022ec1f4c15d4bc",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.dongfeng-nissan.com.cn/car/n7": {
+    "hash": "22f1fbfe72430891",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.exeedcars.com/xjy/es_reev/": {
+    "hash": "92cadd7fdc17de16",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.exeedcars.com/xjy/et_new/": {
+    "hash": "d3cd4f15405aa7c9",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.fangchengbao.com/": {
+    "hash": "91fe2c51db7a2132",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.fangchengbao.com/bao5": {
+    "hash": "b11d3ca8b01be51b",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.fangchengbao.com/disposition-tai7.html": {
+    "hash": "8117331adcb57235",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.fangchengbao.com/product/bao8.html": {
+    "hash": "51e5e159b3be05b1",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.galaxy-geely.com/": {
+    "hash": "5fd971ae8b0c02b0",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.galaxy-geely.com/M9": {
+    "hash": "0b20f9fe9b228273",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.galaxy-geely.com/l6": {
+    "hash": "46d3d694a6749c75",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.galaxy-geely.com/p145": {
+    "hash": "2d53cbd6b40c879d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.hyptec.com/": {
+    "hash": "a41d034c5a6b591d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.hyptec.com/vehicle/config/table?alias=aHlwZXJfaGw%3D": {
+    "hash": "05dbb67f5ff555ee",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.hyundai-n.com.cn/ioniq-5-n.html": {
+    "hash": "e3589ca05b6a740a",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.icarglobal.com/zh/carview/iCARV23/": {
+    "hash": "0919578b3e600dda",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.icarglobal.com/zh/carview/iCARV27/": {
+    "hash": "ba3a070b2bb61902",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.immotors.com/website/news_detail/234": {
+    "hash": "491fee11e0ec11e3",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.immotors.com/website/news_detail/242": {
+    "hash": "8a2ee2ea5b41f592",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.immotors.com/website/vehicle_config/l6m2": {
+    "hash": "2c7a6ca02edfa135",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.immotors.com/website/vehicle_config/ls6m3": {
+    "hash": "b54565ead152b280",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.jetour.com.cn/vehicles/shanhaiT1siqu/": {
+    "hash": "283cd83095bc3264",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.jetour.com.cn/vehicles/xinshanhaiL7Plus/": {
+    "hash": "ee55c1b9da507bad",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.leapmotor.cn/parameter-pk-web.html?platform=web&carTypeId=15": {
+    "hash": "d52ac79328a17f8c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lexus.com.cn/node/5709": {
+    "hash": "887d863acd3f9eb5",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lixiang.com/configuration.html": {
+    "hash": "ae7b81a293751ae3",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lixiang.com/i6": {
+    "hash": "005e779d3412516e",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lixiang.com/i8": {
+    "hash": "067cb9ea85ce50c7",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lixiang.com/news/186.html": {
+    "hash": "ec42492d669da27c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lixiang.com/news/188.html": {
+    "hash": "fe005751bca4b322",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lynkco.com.cn/cars/900/900-configurator": {
+    "hash": "ddc6dd03f92505dc",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.lynkco.com.cn/cars/model-config": {
+    "hash": "887455e00182f125",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.mercedes-benz.com.cn/vehicles/suv/g-580.html": {
+    "hash": "86a4cbfc9c186de8",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.minichina.com.cn/zh_CN/home/range/all-electric-mini-aceman.html": {
+    "hash": "a42c5dc1840cf8da",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.minichina.com.cn/zh_CN/home/range/all-electric-mini-cooper.html": {
+    "hash": "c9fc4e6a34e07482",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.onvo.cn/l90": {
+    "hash": "ec30f4e2609a5c83",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.oraev.com/configure/haomao/": {
+    "hash": "6ab27f1c81cedffd",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.oraev.com/configure/sdm/": {
+    "hash": "64710c6b48f5858b",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.porsche.cn/china/zh/models/macan/macan-electric-models/macan-electric/": {
+    "hash": "b7f46ee0f1e34e1d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.roewe.com.cn/vehicles/d5x-dmh/": {
+    "hash": "0eac3a08aa436645",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.roewe.com.cn/vehicles/d7-dmh/": {
+    "hash": "7e04f0a50f6f6c64",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.roxmotor.com/rox01/configuration/": {
+    "hash": "9a2479b7f3f9c96d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.saicmg.com/faq/mg-mg4-budget-value-01.html": {
+    "hash": "d3becea02730cad5",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.saicmg.com/vehicles/concept/cyberster/index.html": {
+    "hash": "f54cd8d168658b61",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.saicmotor.com/m/xwzx/xwk/2025/61959.shtml": {
+    "hash": "f584ead8d7835e2c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.sgmw.com.cn/carDetail?id=267": {
+    "hash": "f505b94f410e0d0d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.sgmw.com.cn/carDetail?id=273": {
+    "hash": "6a0c7472f2b9abba",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.tanksuv.com/carparam-500.html": {
+    "hash": "3db37b28a00a3eb1",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.tanksuv.com/tank400.html": {
+    "hash": "1dcf32d9be83e687",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.tesla.cn/campaign/sales-promo-overview": {
+    "hash": "dae2c55531dadc92",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.volvocars.com.cn/zh-cn/l/specifications/em90-electric/": {
+    "hash": "ede1e921ec9bd110",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.volvocars.com.cn/zh-cn/l/specifications/es90-electric/": {
+    "hash": "83712c5a8137417c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.voyah.com.cn/dreamer9.html": {
+    "hash": "cebf8f6a04fd35c4",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.voyah.com.cn/titan.html": {
+    "hash": "b82632dc6afa3d35",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.wey.com/gaoshan.html": {
+    "hash": "f9ea6166725613c1",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.wey.com/lanshan.html": {
+    "hash": "f6814a7c5a454a0f",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.wuling.com/carDetail?id=257": {
+    "hash": "180a3e2530e17c11",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.wuling.com/carDetail?id=292": {
+    "hash": "294fa7b7375d4aed",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.wuling.com/mobile/carDetail?id=301": {
+    "hash": "63cc3635233f3330",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xchuxing.com/series/972": {
+    "hash": "2fe399360175d52c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaomiev.com/car-config": {
+    "hash": "0f31cbe62ad84a05",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaomiev.com/car-config?active=500010402": {
+    "hash": "0f31cbe62ad84a05",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaomiev.com/skynomad/car-config": {
+    "hash": "a945b999c02c26c1",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaomiev.com/yu7": {
+    "hash": "10551ccdc5fa6988",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/g6_2026/configuration.html": {
+    "hash": "0dec83363c848bdf",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/g7_2026/configuration.html": {
+    "hash": "9195fd3552e45a51",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/g9_2026/configuration.html": {
+    "hash": "275a51cd3b325a27",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/gx/configuration.html": {
+    "hash": "a758f60d1326cf09",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/m03_2026/configuration.html": {
+    "hash": "ff0c2a2e4e4cbf87",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/p7_plus_2026/configuration.html": {
+    "hash": "1490523c6e11e252",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/p7n/configuration.html": {
+    "hash": "0f5084b1af8007e7",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xiaopeng.com/x9_2026/configuration.html": {
+    "hash": "0e20a810c86a88cb",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xinhuanet.com/auto/20260522/f2832e83b23f434daa35035cb0a70885/c.html": {
+    "hash": "0327e1b368e9ed3c",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.xinhuanet.com/auto/20260712/e9392dde131d4015990867e0315b1ce8/c.html": {
+    "hash": "c25decc713546d14",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.yangwangauto.com/car-detail-u7?carModel=0_type1_type2_type3_type4": {
+    "hash": "d9a69b7a2f981366",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.yangwangauto.com/car-detail-u8": {
+    "hash": "f8ba89bc0fe78d54",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.yangwangauto.com/car-u9-detail": {
+    "hash": "e3e352028d5c5554",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.yipai.com.cn/model007new": {
+    "hash": "ebc88bcd7d15895b",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://www.yipai.com.cn/model008": {
+    "hash": "4eac7680f77ee79d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  },
+  "https://yiwei.jac.com.cn/yw3/": {
+    "hash": "81d250bb7d9b9a5d",
+    "last_checked": "2026-12-07T02:17:36Z",
+    "status": 200
+  }
+}
