@@ -1,13 +1,13 @@
 {
-  "synced_at": "2026-11-27T14:46:15+08:00",
-  "data_as_of": "2026-11-27",
+  "synced_at": "2026-12-08T11:06:23+08:00",
+  "data_as_of": "2026-12-08",
   "source_url": "https://www.miit-eidc.org.cn/col/col1691/index.html",
   "limit": 6,
   "total_batches": 6,
   "index_error": null,
   "yhgscx_probe": {
     "portal_url": "https://yhgscx.miit.gov.cn/",
-    "probed_at": "2026-11-27T14:46:12+08:00",
+    "probed_at": "2026-12-08T11:06:17+08:00",
     "portal_reachable": true,
     "api_available": false,
     "api_endpoint": null,
@@ -16,6 +16,32 @@
     "note": "SPA portal reachable, but direct JSON query endpoints are not publicly accessible (https://yhgscx.miit.gov.cn/fuel-consumption-center/fcSearchCtr/queryNewList -> HTTPError: HTTP Error 404: Not Found; https://yhgscx.miit.gov.cn/fuel-consumption-center/fcSearchCtr/queryList -> HTTPError: HTTP Error 404: Not Found); gracefully degraded to miit-eidc.org.cn official attachments."
   },
   "announcements": [
+    {
+      "batch_number": 413,
+      "batch_label": "第413批",
+      "publish_date": "2026-11-27",
+      "title": "《道路机动车辆生产企业及产品》（第413批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第九十二批）、《减免车辆购置税的新能源汽车车型目录》（第三十七批）",
+      "url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "tax_exemption_batch": "第三十七批",
+      "vehicle_vessel_tax_batch": "第九十二批",
+      "attachments": [
+        {
+          "name": "1.道路机动车辆生产企业及产品（第413批）.doc",
+          "category": "vehicle_announcement",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/72882b4648694e238fcb7c2a96bfab0a.doc"
+        },
+        {
+          "name": "2.享受车船税减免优惠的节约能源 使用新能源汽车车型目录（第九十二批）.doc",
+          "category": "vehicle_vessel_tax_catalog",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/e64a5d5e62134a68a9fc3e5a3d42159e.doc"
+        },
+        {
+          "name": "3.减免车辆购置税的新能源汽车车型目录（第三十七批）.doc",
+          "category": "tax_exemption_catalog",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc"
+        }
+      ]
+    },
     {
       "batch_number": 412,
       "batch_label": "第412批",
@@ -143,32 +169,6 @@
           "name": "3.减免车辆购置税的新能源汽车车型目录（第三十二批）.doc",
           "category": "tax_exemption_catalog",
           "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20267/cd3a60502a874c06b481cd9aa5a6790b.doc"
-        }
-      ]
-    },
-    {
-      "batch_number": 407,
-      "batch_label": "第407批",
-      "publish_date": "2026-06-12",
-      "title": "《道路机动车辆生产企业及产品》（第407批）、《享受车船税减免优惠的节约能源 使用新能源汽车车型目录》（第八十六批）、《减免车辆购置税的新能源汽车车型目录》（第三十一批）",
-      "url": "https://www.miit-eidc.org.cn/art/2026/6/12/art_1691_12457.html",
-      "tax_exemption_batch": "第三十一批",
-      "vehicle_vessel_tax_batch": "第八十六批",
-      "attachments": [
-        {
-          "name": "1.道路机动车辆生产企业及产品（第407批）.doc",
-          "category": "vehicle_announcement",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20265/b43b6a0d1ffb47eba041adefa8541476.doc"
-        },
-        {
-          "name": "2.享受车船税减免优惠的节约能源 使用新能源汽车车型目录（第八十六批）.doc",
-          "category": "vehicle_vessel_tax_catalog",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20265/9da5e8eab94f46e79e4a29196851c23d.doc"
-        },
-        {
-          "name": "3.减免车辆购置税的新能源汽车车型目录（第三十一批）.doc",
-          "category": "tax_exemption_catalog",
-          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20265/feab2b5562ef4ae0a857c85d32907c45.doc"
         }
       ]
     }

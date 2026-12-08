@@ -1,12 +1,74 @@
 {
-  "synced_at": "2026-11-27T14:46:15+08:00",
-  "data_as_of": "2026-11-27",
+  "synced_at": "2026-12-08T11:06:26+08:00",
+  "data_as_of": "2026-12-08",
   "compared_against": "catalog.json",
   "repo_model_count": 231,
-  "miit_passenger_entries": 55,
-  "matched_entries": 6,
-  "total_untracked_models": 26,
+  "miit_passenger_entries": 28,
+  "matched_entries": 5,
+  "total_untracked_models": 16,
   "candidates": [
+    {
+      "manufacturer": "大众汽车（安徽）有限公司",
+      "common_name": "ID.UNYX与众09",
+      "model_names": [
+        "ID.UNYX与众09"
+      ],
+      "suggested_brand_slugs": [
+        "volkswagen"
+      ],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "VWA70022BEV1"
+      ],
+      "ev_ranges_km": [
+        "610"
+      ],
+      "battery_capacities_kwh": [
+        "70.324"
+      ],
+      "curb_weights_kg": [
+        "2078"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "北京奔驰汽车有限公司",
+      "common_name": "C 300 LL",
+      "model_names": [
+        "C 300 LL"
+      ],
+      "suggested_brand_slugs": [
+        "mercedes"
+      ],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "BJ7004VLBEV"
+      ],
+      "ev_ranges_km": [
+        "602"
+      ],
+      "battery_capacities_kwh": [
+        "68"
+      ],
+      "curb_weights_kg": [
+        "2315"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
     {
       "manufacturer": "比亚迪汽车有限公司",
       "common_name": "比亚迪汉,比亚迪汉08",
@@ -20,39 +82,27 @@
         "fangchengbao",
         "yangwang"
       ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
       "powertrain_types": [
-        "BEV",
-        "PHEV"
+        "BEV"
       ],
       "product_model_codes": [
-        "BYD7000CEBEV2",
-        "BYD7000CEBEV1",
-        "BYD7000CEBEV3",
-        "BYD7150CE6HEV1"
+        "BYD7000CEBEV4"
       ],
       "ev_ranges_km": [
-        "775(CLTC)",
-        "730(CLTC)",
-        "875(CLTC)",
-        "300"
+        "875(CLTC)"
       ],
       "battery_capacities_kwh": [
-        "76.744",
-        "88.682",
-        "45.36"
+        "88.682"
       ],
       "curb_weights_kg": [
-        "2005",
-        "2351",
-        "2125",
-        "2115"
+        "2170"
       ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 4
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
     },
     {
       "manufacturer": "北京新能源汽车股份有限公司",
@@ -64,860 +114,418 @@
         "arcfox",
         "hima"
       ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
       "powertrain_types": [
-        "BEV",
-        "REEV"
+        "BEV"
       ],
       "product_model_codes": [
-        "BJ6500A602SBEV",
-        "BJ6500A601SBEV",
-        "BJ6500A60SBEV",
-        "BJ6500A603SBEV",
-        "BJ6500A60RSSHEV",
-        "BJ6500A601RSSHEV"
+        "BJ6500A605SBEV",
+        "BJ6500A604SBEV"
       ],
       "ev_ranges_km": [
-        "650",
         "715",
-        "232"
+        "650"
       ],
       "battery_capacities_kwh": [
-        "75.4",
-        "72.8",
-        "81.9",
         "84.8",
-        "42.5",
-        "43.9"
+        "75.4"
       ],
       "curb_weights_kg": [
-        "1980",
-        "2050",
-        "2000"
+        "2065/2075",
+        "1980"
       ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 6
-    },
-    {
-      "manufacturer": "奇瑞汽车股份有限公司",
-      "common_name": "风云T7",
-      "model_names": [
-        "风云T7"
-      ],
-      "suggested_brand_slugs": [
-        "exeed-sterra",
-        "icar",
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "SQR6460BEVT1Q1"
-      ],
-      "ev_ranges_km": [
-        "600"
-      ],
-      "battery_capacities_kwh": [
-        "65.44"
-      ],
-      "curb_weights_kg": [
-        "1795"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "奇瑞汽车股份有限公司",
-      "common_name": "ET7,EX7",
-      "model_names": [
-        "ET7",
-        "EX7"
-      ],
-      "suggested_brand_slugs": [
-        "exeed-sterra",
-        "icar",
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "SQR6500BEVE0YC"
-      ],
-      "ev_ranges_km": [
-        "860"
-      ],
-      "battery_capacities_kwh": [
-        "117.2(1I3)/111.6(1I1)"
-      ],
-      "curb_weights_kg": [
-        "2280"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "上海汽车集团股份有限公司",
-      "common_name": "尚界Z9",
-      "model_names": [
-        "尚界Z9"
-      ],
-      "suggested_brand_slugs": [
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "CSA6516BBEV2",
-        "CSA6516BBEV1"
-      ],
-      "ev_ranges_km": [
-        "670",
-        "740"
-      ],
-      "battery_capacities_kwh": [
-        "100.2"
-      ],
-      "curb_weights_kg": [
-        "2715/2794",
-        "2595"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
       "variant_count": 2
     },
     {
       "manufacturer": "上海汽车集团股份有限公司",
-      "common_name": "家越07",
+      "common_name": "家越06",
       "model_names": [
-        "家越07"
+        "家越06"
       ],
       "suggested_brand_slugs": [],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "CSA6494HBEV1"
-      ],
-      "ev_ranges_km": [
-        "651"
-      ],
-      "battery_capacities_kwh": [
-        "80.6"
-      ],
-      "curb_weights_kg": [
-        "2050/2075/2120"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "长城汽车股份有限公司",
-      "common_name": "V9X",
-      "model_names": [
-        "V9X"
-      ],
-      "suggested_brand_slugs": [
-        "wey",
-        "tank"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "CC6520DH21HABEV"
-      ],
-      "ev_ranges_km": [
-        "655"
-      ],
-      "battery_capacities_kwh": [
-        "100"
-      ],
-      "curb_weights_kg": [
-        "2750"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "长城汽车股份有限公司",
-      "common_name": "V8X",
-      "model_names": [
-        "V8X"
-      ],
-      "suggested_brand_slugs": [
-        "wey",
-        "tank"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
       "powertrain_types": [
         "BEV",
         "PHEV"
       ],
       "product_model_codes": [
-        "CC6520DG21HABEV",
-        "CC6520DG21CPHEV",
-        "CC6520DG20BPHEV",
-        "CC6520DG20APHEV"
+        "CSA6485RBEV1",
+        "CSA6485RBEV2",
+        "CSA6485RFCHEV2"
       ],
       "ev_ranges_km": [
-        "665",
-        "312",
-        "200"
+        "610/600/587",
+        "800",
+        "155/152"
       ],
       "battery_capacities_kwh": [
-        "100",
-        "64.7",
-        "64.7/64.6",
-        "42.8"
+        "67.0",
+        "91.0",
+        "30.0"
       ],
       "curb_weights_kg": [
-        "2650",
-        "2715",
-        "2685",
-        "2570"
+        "1835/1900/1955",
+        "1900/1955",
+        "1810/1870/1915"
       ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 4
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 3
     },
     {
-      "manufacturer": "赛力斯汽车有限公司",
-      "common_name": "ME7",
+      "manufacturer": "宜宾凯翼汽车有限公司",
+      "common_name": "V3",
       "model_names": [
-        "ME7"
-      ],
-      "suggested_brand_slugs": [
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "SKE6502DBEVA2F",
-        "SKE6502DBEVR2"
-      ],
-      "ev_ranges_km": [
-        "775",
-        "837"
-      ],
-      "battery_capacities_kwh": [
-        "97.644"
-      ],
-      "curb_weights_kg": [
-        "2425/2480",
-        "2295/2370"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 2
-    },
-    {
-      "manufacturer": "赛力斯汽车有限公司",
-      "common_name": "问界M7EV",
-      "model_names": [
-        "问界M7EV"
-      ],
-      "suggested_brand_slugs": [
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "SKE6511DBEVA1F",
-        "SKE6511DBEVR2"
-      ],
-      "ev_ranges_km": [
-        "661/636",
-        "715/681"
-      ],
-      "battery_capacities_kwh": [
-        "97.644"
-      ],
-      "curb_weights_kg": [
-        "2660/2715",
-        "2545/2605"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 2
-    },
-    {
-      "manufacturer": "一汽-大众汽车有限公司",
-      "common_name": "ID.AURA L5",
-      "model_names": [
-        "ID.AURA L5"
-      ],
-      "suggested_brand_slugs": [
-        "audi",
-        "volkswagen"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "FV70012BAABEV",
-        "FV70012BABBEV",
-        "FV70012AABEV",
-        "FV70012BACBEV"
-      ],
-      "ev_ranges_km": [
-        "580",
-        "575",
-        "470",
-        "565"
-      ],
-      "battery_capacities_kwh": [
-        "58.5",
-        "45.8"
-      ],
-      "curb_weights_kg": [
-        "1793",
-        "1795",
-        "1699"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 4
-    },
-    {
-      "manufacturer": "广汽埃安新能源汽车股份有限公司",
-      "common_name": "埃安i60",
-      "model_names": [
-        "埃安i60"
-      ],
-      "suggested_brand_slugs": [
-        "aion",
-        "hyptec"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "AHC6470BEVJ1B"
-      ],
-      "ev_ranges_km": [
-        "630"
-      ],
-      "battery_capacities_kwh": [
-        "70.189"
-      ],
-      "curb_weights_kg": [
-        "1825/1870"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "东风汽车集团有限公司",
-      "common_name": "奕境X9",
-      "model_names": [
-        "奕境X9"
-      ],
-      "suggested_brand_slugs": [
-        "voyah"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "DFM6531S5F1BEV",
-        "DFM6531S5F0BEV"
-      ],
-      "ev_ranges_km": [
-        "650/620",
-        "705/670"
-      ],
-      "battery_capacities_kwh": [
-        "102.15"
-      ],
-      "curb_weights_kg": [
-        "2877",
-        "2723"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 2
-    },
-    {
-      "manufacturer": "华晨宝马汽车有限公司",
-      "common_name": "新世代宝马iX3",
-      "model_names": [
-        "新世代宝马iX3"
-      ],
-      "suggested_brand_slugs": [
-        "bmw"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "BMW6495ABBEV",
-        "BMW6495AABEV",
-        "BMW6495CABEV",
-        "BMW6495BABEV"
-      ],
-      "ev_ranges_km": [
-        "847",
-        "919",
-        "630",
-        "702"
-      ],
-      "battery_capacities_kwh": [
-        "113.4",
-        "77.0",
-        "86.9"
-      ],
-      "curb_weights_kg": [
-        "2371",
-        "2357",
-        "2237",
-        "2255"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 4
-    },
-    {
-      "manufacturer": "比亚迪汽车工业有限公司",
-      "common_name": "比亚迪唐",
-      "model_names": [
-        "比亚迪唐"
-      ],
-      "suggested_brand_slugs": [
-        "byd",
-        "denza",
-        "fangchengbao",
-        "yangwang"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "BYD6500BBBEV3"
-      ],
-      "ev_ranges_km": [
-        "770(CLTC)"
-      ],
-      "battery_capacities_kwh": [
-        "105.792"
-      ],
-      "curb_weights_kg": [
-        "2520"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "比亚迪汽车工业有限公司",
-      "common_name": "比亚迪海狮08",
-      "model_names": [
-        "比亚迪海狮08"
-      ],
-      "suggested_brand_slugs": [
-        "byd",
-        "denza",
-        "fangchengbao",
-        "yangwang"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "BYD6510BNBEV5",
-        "BYD6510BNBEV4"
-      ],
-      "ev_ranges_km": [
-        "900",
-        "800"
-      ],
-      "battery_capacities_kwh": [
-        "115.072"
-      ],
-      "curb_weights_kg": [
-        "2645",
-        "2765/2710"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 2
-    },
-    {
-      "manufacturer": "上汽通用五菱汽车股份有限公司",
-      "common_name": "五菱扬光L",
-      "model_names": [
-        "五菱扬光L"
-      ],
-      "suggested_brand_slugs": [
-        "gm"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "BEV"
-      ],
-      "product_model_codes": [
-        "LZW6510BEVA2"
-      ],
-      "ev_ranges_km": [
-        "410（CLTC）"
-      ],
-      "battery_capacities_kwh": [
-        "56.0"
-      ],
-      "curb_weights_kg": [
-        "1825"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "光束汽车有限公司",
-      "common_name": "ORA 7",
-      "model_names": [
-        "ORA 7"
+        "V3"
       ],
       "suggested_brand_slugs": [],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
       "powertrain_types": [
         "BEV"
       ],
       "product_model_codes": [
-        "SAL7001BH01ABEV"
+        "WHJ6500BEVV311"
       ],
       "ev_ranges_km": [
-        "660（CLTC）"
+        "570"
+      ],
+      "battery_capacities_kwh": [
+        "97.44"
+      ],
+      "curb_weights_kg": [
+        "2600"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "肇庆小鹏新能源投资有限公司",
+      "common_name": "小鹏P7",
+      "model_names": [
+        "小鹏P7"
+      ],
+      "suggested_brand_slugs": [
+        "xiaopeng"
+      ],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "NHQ7002BEVED"
+      ],
+      "ev_ranges_km": [
+        "635/565"
+      ],
+      "battery_capacities_kwh": [
+        "74.9"
+      ],
+      "curb_weights_kg": [
+        "2220"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "长城汽车股份有限公司",
+      "common_name": "ORA 5",
+      "model_names": [
+        "ORA 5"
+      ],
+      "suggested_brand_slugs": [
+        "wey",
+        "tank"
+      ],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "CC7002DE00HHBEV"
+      ],
+      "ev_ranges_km": [
+        "701"
       ],
       "battery_capacities_kwh": [
         "68.9"
       ],
       "curb_weights_kg": [
-        "1850"
+        "1760"
       ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
       "variant_count": 1
     },
     {
-      "manufacturer": "比亚迪汽车有限公司",
-      "common_name": "方程豹钛9",
+      "manufacturer": "合众新能源汽车股份有限公司",
+      "common_name": "哪吒X",
       "model_names": [
-        "方程豹钛9"
+        "哪吒X"
+      ],
+      "suggested_brand_slugs": [],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "THZ6460BEVS37L"
+      ],
+      "ev_ranges_km": [
+        "420"
+      ],
+      "battery_capacities_kwh": [
+        "53.326"
+      ],
+      "curb_weights_kg": [
+        "1670"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "广汽埃安新能源汽车股份有限公司",
+      "common_name": "埃安V",
+      "model_names": [
+        "埃安V"
       ],
       "suggested_brand_slugs": [
-        "fangchengbao",
-        "byd",
-        "denza",
-        "yangwang"
+        "aion",
+        "hyptec"
       ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "AHC6460BEVJ1A"
+      ],
+      "ev_ranges_km": [
+        "590"
+      ],
+      "battery_capacities_kwh": [
+        "75.26"
+      ],
+      "curb_weights_kg": [
+        "1940"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "福建奔驰汽车有限公司",
+      "common_name": "VLE 300",
+      "model_names": [
+        "VLE 300"
+      ],
+      "suggested_brand_slugs": [],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "FA6530MBEV",
+        "FA6530EBEV"
+      ],
+      "ev_ranges_km": [
+        "805",
+        "810"
+      ],
+      "battery_capacities_kwh": [
+        "121"
+      ],
+      "curb_weights_kg": [
+        "3080",
+        "3030"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 2
+    },
+    {
+      "manufacturer": "福建奔驰汽车有限公司",
+      "common_name": "VLE 400",
+      "model_names": [
+        "VLE 400"
+      ],
+      "suggested_brand_slugs": [],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "FA6530TBEV"
+      ],
+      "ev_ranges_km": [
+        "760"
+      ],
+      "battery_capacities_kwh": [
+        "121"
+      ],
+      "curb_weights_kg": [
+        "3220"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "北京汽车制造厂有限公司",
+      "common_name": "乐乐,来福",
+      "model_names": [
+        "乐乐",
+        "来福"
+      ],
+      "suggested_brand_slugs": [],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "BAW7001UBJBEV"
+      ],
+      "ev_ranges_km": [
+        "330"
+      ],
+      "battery_capacities_kwh": [
+        "31.94"
+      ],
+      "curb_weights_kg": [
+        "1185"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "上汽通用五菱汽车股份有限公司",
+      "common_name": "星光730",
+      "model_names": [
+        "星光730"
+      ],
+      "suggested_brand_slugs": [
+        "gm"
+      ],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
+      "powertrain_types": [
+        "BEV"
+      ],
+      "product_model_codes": [
+        "LZW6490BEVA8"
+      ],
+      "ev_ranges_km": [
+        "510（CLTC）"
+      ],
+      "battery_capacities_kwh": [
+        "60.0"
+      ],
+      "curb_weights_kg": [
+        "1810"
+      ],
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 1
+    },
+    {
+      "manufacturer": "东风汽车有限公司",
+      "common_name": "东风日产NX7",
+      "model_names": [
+        "东风日产NX7"
+      ],
+      "suggested_brand_slugs": [
+        "voyah",
+        "nissan"
+      ],
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
       "powertrain_types": [
         "PHEV"
       ],
       "product_model_codes": [
-        "QCJ6530BE6HEV4"
+        "DFL6480NAPJ1PHEV",
+        "DFL6480NAPJ3PHEV"
       ],
       "ev_ranges_km": [
-        "310"
+        "121/111/107",
+        "156"
       ],
       "battery_capacities_kwh": [
-        "66.48"
+        "20.3",
+        "30.00"
       ],
       "curb_weights_kg": [
-        "2965"
+        "1797/1845/1890",
+        "1932/1952"
       ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "奇瑞汽车股份有限公司",
-      "common_name": "风云T9L",
-      "model_names": [
-        "风云T9L"
-      ],
-      "suggested_brand_slugs": [
-        "exeed-sterra",
-        "icar",
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "PHEV"
-      ],
-      "product_model_codes": [
-        "SQR6490CHEVT295"
-      ],
-      "ev_ranges_km": [
-        "170"
-      ],
-      "battery_capacities_kwh": [
-        "32.659"
-      ],
-      "curb_weights_kg": [
-        "2023"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "奇瑞汽车股份有限公司",
-      "common_name": "ARRIZO 7 CDM",
-      "model_names": [
-        "ARRIZO 7 CDM"
-      ],
-      "suggested_brand_slugs": [
-        "exeed-sterra",
-        "icar",
-        "hima"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "PHEV"
-      ],
-      "product_model_codes": [
-        "SQR7150CHEVM1FA"
-      ],
-      "ev_ranges_km": [
-        "116"
-      ],
-      "battery_capacities_kwh": [
-        "19.527"
-      ],
-      "curb_weights_kg": [
-        "1598"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "浙江吉利汽车有限公司",
-      "common_name": "银河战舰700",
-      "model_names": [
-        "银河战舰700"
-      ],
-      "suggested_brand_slugs": [
-        "geely-galaxy",
-        "zeekr",
-        "lynkco",
-        "smart"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "PHEV"
-      ],
-      "product_model_codes": [
-        "MR2031DCHEV101"
-      ],
-      "ev_ranges_km": [
-        "165"
-      ],
-      "battery_capacities_kwh": [
-        "47.14"
-      ],
-      "curb_weights_kg": [
-        "2870"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "浙江吉利汽车有限公司",
-      "common_name": "领克900L",
-      "model_names": [
-        "领克900L"
-      ],
-      "suggested_brand_slugs": [
-        "lynkco",
-        "geely-galaxy",
-        "zeekr",
-        "smart"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "PHEV"
-      ],
-      "product_model_codes": [
-        "MR6532DCHEV101",
-        "MR6532DCHEV102"
-      ],
-      "ev_ranges_km": [
-        "320",
-        "245"
-      ],
-      "battery_capacities_kwh": [
-        "70",
-        "55.1"
-      ],
-      "curb_weights_kg": [
-        "2965/3045",
-        "2880"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
       "variant_count": 2
     },
     {
       "manufacturer": "上汽通用汽车有限公司",
-      "common_name": "GL8,GL8 ES",
+      "common_name": "ELECTRA GS",
       "model_names": [
-        "GL8",
-        "GL8 ES"
+        "ELECTRA GS"
       ],
       "suggested_brand_slugs": [
         "gm"
       ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
+      "batch_label": "第413批",
+      "tax_exemption_batch": "第三十七批",
+      "publish_date": "2026-11-27",
       "powertrain_types": [
         "PHEV"
       ],
       "product_model_codes": [
-        "SGM6525UAPHEV"
+        "SGM7152MBPHEV",
+        "SGM7152MCPHEV",
+        "SGM7152MAPHEV"
       ],
       "ev_ranges_km": [
-        "150"
+        "179",
+        "175",
+        "110"
       ],
       "battery_capacities_kwh": [
-        "35.5"
+        "32.6",
+        "20.4"
       ],
       "curb_weights_kg": [
-        "2310/2390"
+        "1850",
+        "1890",
+        "1780"
       ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "上汽通用汽车有限公司",
-      "common_name": "GL8 ENCASA",
-      "model_names": [
-        "GL8 ENCASA"
-      ],
-      "suggested_brand_slugs": [
-        "gm"
-      ],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "PHEV"
-      ],
-      "product_model_codes": [
-        "SGM6536UGPHEV"
-      ],
-      "ev_ranges_km": [
-        "176"
-      ],
-      "battery_capacities_kwh": [
-        "40.9"
-      ],
-      "curb_weights_kg": [
-        "2640"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
-    },
-    {
-      "manufacturer": "江铃汽车股份有限公司",
-      "common_name": "全顺TRANSIT",
-      "model_names": [
-        "全顺TRANSIT"
-      ],
-      "suggested_brand_slugs": [],
-      "batch_label": "第412批",
-      "tax_exemption_batch": "第三十六批",
-      "publish_date": "2026-11-17",
-      "powertrain_types": [
-        "PHEV"
-      ],
-      "product_model_codes": [
-        "JX6533PA-M6PHEV"
-      ],
-      "ev_ranges_km": [
-        "150"
-      ],
-      "battery_capacities_kwh": [
-        "43.53"
-      ],
-      "curb_weights_kg": [
-        "2525/2575/2695/2755"
-      ],
-      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/17/art_1691_12928.html",
-      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/247e947917ff46bda9d43218d62e9747.doc",
-      "variant_count": 1
+      "announcement_url": "https://www.miit-eidc.org.cn/art/2026/11/27/art_1691_13012.html",
+      "attachment_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/719c41d6d7b648df8b3780ddedf08f5c.doc",
+      "variant_count": 3
     }
   ]
 }
